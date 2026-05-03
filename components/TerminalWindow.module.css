@@ -1,0 +1,68 @@
+.terminalContainer {
+  background-color: #1A1A1A; /* Slightly softer black */
+  border-radius: 12px; /* Softer radius */
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15), 0 4px 12px rgba(0, 0, 0, 0.1); /* Softer, wider shadow for the light bg */
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  border: 1px solid rgba(0,0,0,0.05); /* Very subtle border */
+}
+
+.terminalHeader {
+  background-color: #252526;
+  padding: 10px 15px;
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid #111;
+}
+
+.macButtons {
+  display: flex;
+  gap: 8px;
+}
+
+.macBtnClose, .macBtnMinimize, .macBtnMaximize {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+}
+
+.macBtnClose { background-color: #FF5F56; }
+.macBtnMinimize { background-color: #FFBD2E; }
+.macBtnMaximize { background-color: #27C93F; }
+
+.terminalTitle {
+  flex-grow: 1;
+  text-align: center;
+  color: #888;
+  font-family: monospace;
+  font-size: 0.85rem;
+  letter-spacing: 1px;
+}
+
+.terminalBody {
+  padding: 20px;
+  flex-grow: 1;
+  overflow-y: auto;
+  background-color: #121212;
+}
+
+.preCode {
+  margin: 0;
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 0.9rem;
+  line-height: 1.5;
+  color: #E0E0E0;
+  white-space: pre-wrap;
+  word-wrap: break-word;
+}
+
+/* Syntax Highlighting Classes (Globally defined in this module implicitly or applied directly) */
+:global(.comment) { color: #6A9955; font-style: italic; }
+:global(.keyword) { color: #569CD6; }
+:global(.string) { color: #CE9178; }
+:global(.blue) { color: #569CD6; }
+:global(.green) { color: #27C93F; }
+:global(.yellow) { color: #FFBD2E; font-weight: bold; }

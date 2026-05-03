@@ -1,0 +1,124 @@
+.header {
+  position: relative;
+  background-color: var(--bg-white);
+  color: var(--text-dark);
+  padding: 6rem 0;
+  border-bottom: 1px solid var(--border-color);
+  text-align: center;
+}
+
+.headerContainer {
+  position: relative;
+  z-index: 10;
+}
+
+.header h1 {
+  font-size: 3.5rem;
+  font-weight: 900;
+  margin-bottom: 1rem;
+  letter-spacing: -1px;
+}
+
+.header p {
+  font-size: 1.2rem;
+  color: var(--text-muted);
+}
+
+.contactSection {
+  padding: 6rem 0;
+  background-color: var(--bg-light);
+}
+
+.contactContainer {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 4rem;
+}
+
+@media (max-width: 768px) {
+  .contactContainer {
+    grid-template-columns: 1fr;
+  }
+}
+
+.contactInfo h2 {
+  font-size: 2.5rem;
+  color: var(--text-dark);
+  margin-bottom: 1rem;
+}
+
+.contactInfo > p {
+  font-size: 1.1rem;
+  color: var(--text-muted);
+  margin-bottom: 3rem;
+  line-height: 1.6;
+}
+
+.infoBlock {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 2rem;
+}
+
+.infoBlock .icon {
+  font-size: 1.8rem;
+  margin-right: 1.5rem;
+  background: var(--bg-white);
+  padding: 1rem;
+  border-radius: 50%;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+.infoBlock h3 {
+  font-size: 1.2rem;
+  color: var(--text-dark);
+  margin-bottom: 0.5rem;
+}
+
+.infoBlock p {
+  color: var(--text-muted);
+  line-height: 1.5;
+}
+
+.formWrapper {
+  padding: 3rem;
+  border-radius: 12px;
+}
+
+.formWrapper h2 {
+  font-size: 2rem;
+  margin-bottom: 2rem;
+  color: var(--text-dark);
+}
+
+.formGroup {
+  margin-bottom: 1.5rem;
+}
+
+.formGroup label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  color: var(--text-dark);
+}
+
+.formGroup input,
+.formGroup select,
+.formGroup textarea {
+  width: 100%;
+  padding: 0.8rem 1rem;
+  border: 1px solid var(--border-color);
+  border-radius: 6px;
+  background-color: var(--bg-white);
+  color: var(--text-dark);
+  font-family: var(--font-main);
+  transition: border-color var(--transition-speed);
+}
+
+.formGroup input:focus,
+.formGroup select:focus,
+.formGroup textarea:focus {
+  outline: none;
+  border-color: var(--primary-red);
+  box-shadow: 0 0 0 3px rgba(211, 47, 47, 0.1);
+}
